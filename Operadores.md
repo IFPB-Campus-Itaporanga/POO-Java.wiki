@@ -27,3 +27,15 @@ _/=_ | Divisão e atribuição
 _%=_ | Módulo e atribuição
 
 
+# Operadores lógicos
+
+Símbolo(s) | Significado
+------------ | -------------
+. | .
+. | .
+. | .
+. | .
+. | .
+. | .
+. | .
+. | .
