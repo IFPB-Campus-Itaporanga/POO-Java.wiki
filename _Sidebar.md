@@ -1,6 +1,19 @@
-# [1. Programação Orientada a Objetos](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/1.-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
-### [1.1. Princípios da Programação Orientada a Objetos](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.-Princ%C3%ADpios-da-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
-# [2. Linguagem JAVA](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.-Linguagem-JAVA)
-### [2.1. JVM e Bytecode](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/4.-JVM-e-Bytecode)
-### [2.2. Primeiro programa em Java](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/9.-Operadores#:~:text=5.%20Primeiro%20programa%20em%20Java)
+### [1. Programação Orientada a Objetos](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/1.-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
+
+[1.1. Princípios da Programação Orientada a Objetos](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/1.1.-Princ%C3%ADpios-da-Programa%C3%A7%C3%A3o-Orientada-a-Objetos)
+
+### [2. Linguagem JAVA](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.-Linguagem-JAVA)
+
+[2.1. JVM e Bytecode](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.1.-JVM-e-Bytecode)
+
 [2.2. Primeiro programa em Java](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.2.-Primeiro-programa-em-Java)
+
+[2.3. Nomes em JAVA](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.3.-Nomes-em-JAVA)
+
+[2.4. Tipos em JAVA](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.4.-Tipos-em-JAVA)
+
+[2.5. Sintaxe](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.5.-Sintaxe)
+
+[2.6. Operadores](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.6.-Operadores)
+
+[2.7. Palavras chave](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.7.-Palavras-chave)
