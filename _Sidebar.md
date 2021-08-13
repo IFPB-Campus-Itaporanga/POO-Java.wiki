@@ -20,4 +20,5 @@
 
 ### [3. Estruturas de Controle](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.-Estruturas-de-controle-em-JAVA)
 
-[3.1. IF...ELSE](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.1.-IF...ELSE)
+[3.2. IF...ELSE](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.2.-IF...ELSE)
+
