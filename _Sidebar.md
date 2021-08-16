@@ -22,7 +22,7 @@
 
 [3.1. for](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.1.-for)
 
-[3.2. if...else](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.2.-if-else)
+[3.2. if](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.2.-if)
 
 [3.3. switch](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.3.-switch)
 
