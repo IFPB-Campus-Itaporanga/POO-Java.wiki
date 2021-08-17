@@ -26,3 +26,4 @@
 
 [3.3. switch](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.3.-switch)
 
+[3.4. while e do while](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.4.-while-e-do-while)
