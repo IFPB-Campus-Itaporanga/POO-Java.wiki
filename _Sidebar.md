@@ -16,7 +16,6 @@
 
 [2.6. Operadores](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.6.-Operadores)
 
-[Referências](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/Refer%C3%AAncias)
 [2.7. Palavras chave](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/2.7.-Palavras-chave)
 
 ### [3. Estruturas de Controle](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.-Estruturas-de-controle-em-JAVA)
@@ -30,3 +29,5 @@
 [3.3. switch](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.3.-switch)
 
 [3.4. while e do while](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.4.-while-e-do-while)
+
+[Referências](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/Refer%C3%AAncias)
