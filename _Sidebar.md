@@ -30,4 +30,4 @@
 
 [3.4. while e do while](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/3.4.-while-e-do-while)
 
-[Referências](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/Refer%C3%AAncias)
+### [Referências](https://github.com/IFPB-Campus-Itaporanga/POO-Java/wiki/Refer%C3%AAncias)
